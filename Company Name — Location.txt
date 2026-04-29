@@ -1,0 +1,18 @@
+Company Name — Location
+Month Year – Present / End Date
+
+Managed and maintained company websites, ensuring uptime, performance, and security
+Updated website content (text, images, pages) using CMS platforms like WordPress
+Monitored website performance and fixed bugs or broken links
+Assisted with basic SEO improvements (meta tags, page structure, keywords)
+Performed regular backups and updates of plugins, themes, and systems
+Collaborated with developers/designers to implement new features and improvements
+Tested website functionality across browsers and devices
+🔧 If you want to make it stronger (especially for QA/dev roles):
+
+Add tools + measurable impact, for example:
+
+Reduced page load time by 20% by optimizing images and scripts
+Used tools like Chrome DevTools and Postman to test APIs and debug issues
+Identified and reported bugs using Jira / Trello
+Performed manual testing on website features before deployment
